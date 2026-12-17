@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="R-33 Sentido de circulação na rotatória">
+  <circle cx="100" cy="100" r="88" fill="#C8102E" />
+  <circle cx="100" cy="100" r="70" fill="#FFFFFF" />
+<g fill="none" stroke="#111827" stroke-width="11" stroke-linecap="round">  <path d="M100 60 A40 40 0 0 0 62 114" />  <path d="M70 128 A40 40 0 0 0 130 128" />  <path d="M138 114 A40 40 0 0 0 112 62" /></g><polygon points="56,124 53,104 73,113" fill="#111827" /><polygon points="140,122 121,132 132,143" fill="#111827" /><polygon points="102,60 118,50 118,71" fill="#111827" />
+
+</svg>

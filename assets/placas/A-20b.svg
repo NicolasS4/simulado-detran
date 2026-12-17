@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="A-20b Aclive acentuado">
+  <g transform="translate(100 100) rotate(45)">
+    <rect x="-66" y="-66" width="132" height="132" rx="12" fill="#FACC15" />
+    <rect x="-60" y="-60" width="120" height="120" rx="8" fill="none" stroke="#111827" stroke-width="5" />
+  </g>
+<polygon points="56,126 144,126 144,92" fill="#111827" /><g transform="translate(96 92) rotate(-22)">  <rect x="-18" y="-12" width="36" height="12" rx="3" fill="#111827" />  <path d="M-12 -12 L-7 -20 H7 L12 -12 Z" fill="#111827" />  <circle cx="-10" cy="1" r="4" fill="#111827" />  <circle cx="10" cy="1" r="4" fill="#111827" /></g>
+</svg>

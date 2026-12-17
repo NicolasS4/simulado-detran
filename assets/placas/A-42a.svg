@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="A-42a Início de pista dupla">
+  <g transform="translate(100 100) rotate(45)">
+    <rect x="-66" y="-66" width="132" height="132" rx="12" fill="#FACC15" />
+    <rect x="-60" y="-60" width="120" height="120" rx="8" fill="none" stroke="#111827" stroke-width="5" />
+  </g>
+<path d="M100 144 V116 M90 66 Q100 84 110 66 Z" fill="#111827" /><rect x="92" y="54" width="16" height="30" rx="8" fill="#111827" /><path d="M74 134 V72" stroke="#111827" stroke-width="10" /><polygon points="74,146 62,126 86,126" fill="#111827" /><path d="M126 138 V76" stroke="#111827" stroke-width="10" /><polygon points="126,56 114,76 138,76" fill="#111827" />
+</svg>

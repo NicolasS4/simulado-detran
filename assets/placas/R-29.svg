@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="R-29 Proibido trânsito de pedestres">
+  <circle cx="100" cy="100" r="88" fill="#C8102E" />
+  <circle cx="100" cy="100" r="70" fill="#FFFFFF" />
+
+  <g fill="#111827">
+    <circle cx="102" cy="58" r="9" />
+    <path d="M94 72 Q102 68 110 74 L118 92 L126 98 L121 105 L109 97 L106 89 L102 103 L115 138 L105 142 L95 113 L84 142 L74 138 L88 99 L89 83 L79 94 L73 88 Z" />
+  </g>
+
+  <line x1="48" y1="48" x2="152" y2="152" stroke="#C8102E" stroke-width="15" stroke-linecap="butt" />
+
+</svg>

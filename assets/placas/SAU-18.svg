@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="SAU-18 Pedágio">
+  <rect x="14" y="14" width="172" height="172" rx="16" fill="#0055A4" />
+  <rect x="21" y="21" width="158" height="158" rx="11" fill="none" stroke="#FFFFFF" stroke-width="3.5" />
+<g fill="#FFFFFF">  <rect x="52" y="128" width="96" height="10" rx="2" />  <rect x="62" y="78" width="28" height="50" rx="3" />  <path d="M56 78 L76 60 L96 78 Z" />  <rect x="70" y="88" width="12" height="14" fill="#0055A4" />  <path d="M90 100 L142 74" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" /></g>
+</svg>

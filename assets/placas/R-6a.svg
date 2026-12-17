@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="R-6a Proibido estacionar">
+  <circle cx="100" cy="100" r="88" fill="#C8102E" />
+  <circle cx="100" cy="100" r="70" fill="#FFFFFF" />
+<text x="100" y="132" text-anchor="middle" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="94" font-weight="800">E</text>
+  <line x1="48" y1="48" x2="152" y2="152" stroke="#C8102E" stroke-width="15" stroke-linecap="butt" />
+
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200" width="420" height="200" role="img" aria-label="Comparação entre curva à esquerda (A-2a) e curva acentuada à esquerda (A-1a)">
+<g transform="translate(0 0)">  <g transform="translate(100 100) rotate(45)">
+    <rect x="-66" y="-66" width="132" height="132" rx="12" fill="#FACC15" />
+    <rect x="-60" y="-60" width="120" height="120" rx="8" fill="none" stroke="#111827" stroke-width="5" />
+  </g>
+<path d="M116 144 V112 Q116 92 84 72" fill="none" stroke="#111827" stroke-width="14" /><polygon points="68,62 96,62 80,88" fill="#111827" /></g><g transform="translate(220 0)">  <g transform="translate(100 100) rotate(45)">
+    <rect x="-66" y="-66" width="132" height="132" rx="12" fill="#FACC15" />
+    <rect x="-60" y="-60" width="120" height="120" rx="8" fill="none" stroke="#111827" stroke-width="5" />
+  </g>
+<path d="M118 142 V102 Q118 90 106 90 H76" fill="none" stroke="#111827" stroke-width="14" /><polygon points="56,90 82,72 82,108" fill="#111827" /></g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="SAU-26 Ponto de ônibus ou terminal">
+  <rect x="14" y="14" width="172" height="172" rx="16" fill="#0055A4" />
+  <rect x="21" y="21" width="158" height="158" rx="11" fill="none" stroke="#FFFFFF" stroke-width="3.5" />
+<g fill="#FFFFFF">  <rect x="64" y="54" width="72" height="78" rx="10" />  <rect x="72" y="64" width="56" height="32" rx="4" fill="#0055A4" />  <circle cx="78" cy="114" r="5.5" fill="#0055A4" />  <circle cx="122" cy="114" r="5.5" fill="#0055A4" />  <rect x="72" y="132" width="12" height="12" rx="2" />  <rect x="116" y="132" width="12" height="12" rx="2" /></g>
+</svg>

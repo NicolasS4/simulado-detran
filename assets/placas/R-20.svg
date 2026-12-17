@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="R-20 Proibido acionar buzina ou sinal sonoro">
+  <circle cx="100" cy="100" r="88" fill="#C8102E" />
+  <circle cx="100" cy="100" r="70" fill="#FFFFFF" />
+<path d="M56 106 C56 96 66 96 76 96 H98 L138 74 V126 L98 106 H66 Z" fill="#111827" /><path d="M78 106 C76 122 92 124 94 106" fill="none" stroke="#111827" stroke-width="5" />
+  <line x1="48" y1="48" x2="152" y2="152" stroke="#C8102E" stroke-width="15" stroke-linecap="butt" />
+
+</svg>

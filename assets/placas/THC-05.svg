@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="THC-05 Museu">
+  <rect x="14" y="14" width="172" height="172" rx="16" fill="#6D4423" />
+  <rect x="21" y="21" width="158" height="158" rx="11" fill="none" stroke="#FFFFFF" stroke-width="3.5" />
+<g fill="#FFFFFF">  <polygon points="100,54 52,80 148,80" />  <rect x="58" y="84" width="84" height="7" />  <rect x="64" y="93" width="10" height="36" />  <rect x="85" y="93" width="10" height="36" />  <rect x="105" y="93" width="10" height="36" />  <rect x="126" y="93" width="10" height="36" />  <rect x="52" y="131" width="96" height="10" /></g>
+</svg>

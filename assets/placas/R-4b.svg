@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="R-4b Proibido virar à direita">
+  <circle cx="100" cy="100" r="88" fill="#C8102E" />
+  <circle cx="100" cy="100" r="70" fill="#FFFFFF" />
+<path d="M78 142 V98 Q78 86 90 86 H124" fill="none" stroke="#111827" stroke-width="14" /><polygon points="144,86 118,68 118,104" fill="#111827" />
+  <line x1="48" y1="48" x2="152" y2="152" stroke="#C8102E" stroke-width="15" stroke-linecap="butt" />
+
+</svg>

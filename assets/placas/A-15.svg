@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="A-15 Parada obrigatória à frente">
+  <g transform="translate(100 100) rotate(45)">
+    <rect x="-66" y="-66" width="132" height="132" rx="12" fill="#FACC15" />
+    <rect x="-60" y="-60" width="120" height="120" rx="8" fill="none" stroke="#111827" stroke-width="5" />
+  </g>
+<polygon points="100,48 90,62 110,62" fill="#111827" /><rect x="96" y="60" width="8" height="14" fill="#111827" /><polygon points="88,78 112,78 128,94 128,118 112,134 88,134 72,118 72,94" fill="#C8102E" stroke="#111827" stroke-width="3" />
+</svg>

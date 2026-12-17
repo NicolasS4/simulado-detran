@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="SAU-13 Hotel">
+  <rect x="14" y="14" width="172" height="172" rx="16" fill="#0055A4" />
+  <rect x="21" y="21" width="158" height="158" rx="11" fill="none" stroke="#FFFFFF" stroke-width="3.5" />
+<g fill="#FFFFFF">  <rect x="50" y="72" width="10" height="58" rx="2" />  <rect x="140" y="94" width="10" height="36" rx="2" />  <rect x="58" y="106" width="84" height="14" rx="2" />  <circle cx="72" cy="92" r="9" />  <path d="M84 90 H132 Q138 90 138 104 H84 Z" /></g>
+</svg>

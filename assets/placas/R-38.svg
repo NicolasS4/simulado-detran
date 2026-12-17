@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="R-38 Proibido trânsito de ônibus">
+  <circle cx="100" cy="100" r="88" fill="#C8102E" />
+  <circle cx="100" cy="100" r="70" fill="#FFFFFF" />
+
+  <g fill="#111827">
+    <rect x="48" y="72" width="104" height="44" rx="7" />
+    <rect x="55" y="79" width="18" height="15" rx="2" fill="#FFFFFF" />
+    <rect x="77" y="79" width="18" height="15" rx="2" fill="#FFFFFF" />
+    <rect x="99" y="79" width="18" height="15" rx="2" fill="#FFFFFF" />
+    <path d="M121 79 H142 L145 94 H121 Z" fill="#FFFFFF" />
+    <circle cx="72" cy="119" r="9.5" />
+    <circle cx="72" cy="119" r="4" fill="#FFFFFF" />
+    <circle cx="128" cy="119" r="9.5" />
+    <circle cx="128" cy="119" r="4" fill="#FFFFFF" />
+  </g>
+
+  <line x1="48" y1="48" x2="152" y2="152" stroke="#C8102E" stroke-width="15" stroke-linecap="butt" />
+
+</svg>

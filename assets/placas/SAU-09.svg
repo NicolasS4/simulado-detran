@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="SAU-09 Abastecimento">
+  <rect x="14" y="14" width="172" height="172" rx="16" fill="#0055A4" />
+  <rect x="21" y="21" width="158" height="158" rx="11" fill="none" stroke="#FFFFFF" stroke-width="3.5" />
+<rect x="68" y="56" width="48" height="88" rx="6" fill="#FFFFFF" /><rect x="76" y="66" width="32" height="24" rx="3" fill="#0055A4" /><path d="M116 74 H128 Q134 74 134 82 V124 Q134 134 126 134 H116" fill="none" stroke="#FFFFFF" stroke-width="7" /><rect x="60" y="140" width="64" height="8" rx="2" fill="#FFFFFF" />
+</svg>

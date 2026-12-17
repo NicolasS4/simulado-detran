@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulado Teórico CNH — Preparatório de Trânsito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Barra Superior -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <button type="button" class="brand" id="btn-brand-home" title="Voltar ao início">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L4 6v6c0 5.25 3.4 10.15 8 11.5 4.6-1.35 8-6.25 8-11.5V6l-8-4z"/>
+              <path d="M9 12l2 2 4-4"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>Simulado Teórico CNH</strong>
+            <span class="brand-sub" id="status-banco">Carregando banco de questões...</span>
+          </span>
+        </button>
+
+        <div class="topbar-actions">
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-theme" aria-label="Alternar tema claro ou escuro" title="Alternar tema">
+            <svg id="icon-theme-dark" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <svg id="icon-theme-light" class="hidden" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"/>
+              <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+            </svg>
+            <span class="hide-xs" id="label-theme">Escuro</span>
+          </button>
+
+          <button type="button" class="btn btn-ghost btn-sm text-danger hidden" id="btn-reset-geral">
+            Limpar dados
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="container">
+      <!-- TELA INICIAL -->
+      <main id="screen-home">
+        <div id="manual-upload" class="card upload-card hidden">
+          <h2>Carregar banco de questões</h2>
+          <p class="muted">
+            Não foi possível carregar <code>data/questoes.json</code> automaticamente. Se você abriu o arquivo HTML diretamente no navegador, selecione o arquivo JSON abaixo ou inicie um servidor local (<code>python3 -m http.server</code> na pasta <code>site/</code>).
+          </p>
+          <label class="file-picker">
+            <input type="file" id="json-file-input" accept=".json" />
+            <span>Selecionar arquivo questoes.json</span>
+          </label>
+        </div>
+
+        <div id="dashboard" class="hidden">
+          <!-- Barra de Filtros -->
+          <section class="card filter-panel" aria-label="Filtros de estudo">
+            <div class="filter-fields">
+              <div class="filter-group">
+                <label for="filtro-categoria">Matéria / Módulo</label>
+                <select id="filtro-categoria"></select>
+              </div>
+              <div class="filter-group">
+                <label for="filtro-dificuldade">Nível de Dificuldade</label>
+                <select id="filtro-dificuldade">
+                  <option value="TODAS">Todos os níveis</option>
+                  <option value="Fácil">Fácil</option>
+                  <option value="Intermediário">Intermediário</option>
+                  <option value="Difícil">Difícil</option>
+                </select>
+              </div>
+            </div>
+            <div class="filter-meta">
+              <span class="filter-count" id="filtro-contagem">0 questões no recorte</span>
+              <button type="button" class="btn-link hidden" id="btn-limpar-filtros">Restaurar filtros</button>
+            </div>
+          </section>
+
+          <div class="home-layout">
+            <!-- Coluna Principal: Simulado & Modos -->
+            <div class="home-main">
+              <!-- Destaque: Simulado Completo -->
+              <section class="card exam-hero">
+                <div class="exam-hero-header">
+                  <div>
+                    <span class="eyebrow">Simulação de Prova</span>
+                    <h1>Simulado Completo CNH</h1>
+                  </div>
+                  <span class="exam-rule-pill">Nota de corte: 20/30</span>
+                </div>
+                <p class="exam-hero-desc">
+                  Simulação cronometrada no formato da prova teórica de habilitação, com navegação livre entre questões, marcação para revisão e gabarito comentado ao final.
+                </p>
+                <ul class="exam-specs">
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                    <span>30 questões sorteadas</span>
+                  </li>
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    <span>40 minutos de duração</span>
+                  </li>
+                  <li>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+                    <span>66,7% para aprovação</span>
+                  </li>
+                </ul>
+                <div class="exam-hero-actions">
+                  <button type="button" class="btn btn-primary btn-lg" id="btn-start-simulado">
+                    Iniciar Simulado Completo
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+                  </button>
+                </div>
+              </section>
+
+              <!-- Modos Complementares -->
+              <section class="study-modes" aria-label="Modos de estudo">
+                <h2 class="section-heading">Estudo Dirigido & Revisão</h2>
+
+                <div class="mode-list">
+                  <!-- Modo Infinito -->
+                  <article class="card mode-row">
+                    <div class="mode-row-body">
+                      <div class="mode-title-line">
+                        <h3>Banco Completo (Sem Repetição)</h3>
+                        <span class="mono-stat" id="infinito-pct">0%</span>
+                      </div>
+                      <p class="muted">Responda todas as questões do filtro atual com correção imediata e sem repetir questões já feitas.</p>
+                      <div class="progress-track" aria-hidden="true">
+                        <div class="progress-fill" id="infinito-bar" style="width: 0%"></div>
+                      </div>
+                      <p class="muted small" id="infinito-status">0 de 0 respondidas</p>
+                    </div>
+                    <div class="mode-row-actions">
+                      <button type="button" class="btn btn-primary" id="btn-start-infinito">Continuar</button>
+                      <button type="button" class="btn btn-outline" id="btn-reset-infinito">Zerar</button>
+                    </div>
+                  </article>
+
+                  <!-- Flashcards -->
+                  <article class="card mode-row">
+                    <div class="mode-row-body">
+                      <div class="mode-title-line">
+                        <h3>Flashcards de Memorização</h3>
+                        <span class="mono-stat" id="flashcard-pct">0%</span>
+                      </div>
+                      <p class="muted">Estudo ativo de perguntas e respostas com base no CTB. Marque o conteúdo dominado para focar no que falta.</p>
+                      <div class="progress-track" aria-hidden="true">
+                        <div class="progress-fill progress-fill-success" id="flashcard-bar" style="width: 0%"></div>
+                      </div>
+                      <p class="muted small" id="flashcard-status">0 de 0 dominados</p>
+                    </div>
+                    <div class="mode-row-actions">
+                      <button type="button" class="btn btn-outline" id="btn-start-flashcards">Estudar cards</button>
+                      <button type="button" class="btn btn-ghost" id="btn-reset-flashcards">Resetar</button>
+                    </div>
+                  </article>
+
+                  <!-- Treino Rápido / Erros / Salvas -->
+                  <article class="card mode-row mode-row-stacked">
+                    <div class="mode-row-body">
+                      <h3>Sessões Rápidas e Revisão</h3>
+                      <p class="muted">Pratique séries curtas de 10 questões ou revise exatamente os pontos onde você errou ou salvou para consultar depois.</p>
+                    </div>
+                    <div class="quick-actions-grid">
+                      <button type="button" class="quick-action-btn" id="btn-start-rapido">
+                        <span class="qa-title">Treino Rápido</span>
+                        <span class="qa-sub">10 questões aleatórias</span>
+                      </button>
+                      <button type="button" class="quick-action-btn" id="btn-start-erros">
+                        <span class="qa-title">Caderno de Erros <span class="count-pill count-danger" id="badge-erros">0</span></span>
+                        <span class="qa-sub">Refazer questões erradas</span>
+                      </button>
+                      <button type="button" class="quick-action-btn" id="btn-start-favoritas">
+                        <span class="qa-title">Questões Salvas <span class="count-pill" id="badge-favoritas">0</span></span>
+                        <span class="qa-sub">Sua lista de favoritos</span>
+                      </button>
+                    </div>
+                  </article>
+                </div>
+              </section>
+            </div>
+
+            <!-- Coluna Lateral: Desempenho & Histórico -->
+            <aside class="home-sidebar">
+              <section class="card sidebar-card">
+                <h2 class="sidebar-title">Resumo de Desempenho</h2>
+                <div class="kpi-grid">
+                  <div class="kpi-item">
+                    <span class="kpi-label">Respondidas</span>
+                    <strong class="kpi-value" id="stat-respondidas">0</strong>
+                  </div>
+                  <div class="kpi-item">
+                    <span class="kpi-label">Aproveitamento</span>
+                    <strong class="kpi-value" id="stat-acerto">0%</strong>
+                  </div>
+                  <div class="kpi-item">
+                    <span class="kpi-label">A revisar (Erros)</span>
+                    <strong class="kpi-value text-danger" id="stat-erradas">0</strong>
+                  </div>
+                  <div class="kpi-item">
+                    <span class="kpi-label">Cards dominados</span>
+                    <strong class="kpi-value text-success" id="stat-dominados">0</strong>
+                  </div>
+                </div>
+
+                <div class="divider-subtle"></div>
+                <h3 class="sidebar-subtitle">Precisão por Matéria</h3>
+                <div id="category-breakdown" class="category-breakdown">
+                  <p class="muted small">Responda questões para acompanhar seu aproveitamento por módulo.</p>
+                </div>
+              </section>
+
+              <section class="card sidebar-card">
+                <div class="sidebar-title-row">
+                  <h2 class="sidebar-title">Últimos Simulados</h2>
+                  <span class="muted small" id="history-count"></span>
+                </div>
+                <div id="simulado-history" class="history-list">
+                  <p class="muted small">Você ainda não concluiu nenhum simulado completo.</p>
+                </div>
+              </section>
+            </aside>
+          </div>
+        </div>
+      </main>
+
+      <!-- TELA DE QUIZ / SIMULADO / INFINITO -->
+      <section id="screen-quiz" class="hidden" aria-label="Área da prova">
+        <div class="session-toolbar">
+          <div class="session-left">
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-voltar-quiz">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
+              <span>Voltar ao início</span>
+            </button>
+            <span class="session-mode-label" id="quiz-modo-label">Simulado Completo</span>
+          </div>
+
+          <div class="session-right">
+            <div class="timer-pill hidden" id="quiz-timer" aria-live="off">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span id="quiz-timer-text">40:00</span>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm hidden" id="btn-marcar-revisao" title="Marcar questão para revisar depois (R)">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+              <span>Revisar</span>
+            </button>
+            <button type="button" class="btn btn-outline btn-sm" id="btn-favoritar" title="Salvar questão nos favoritos">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <span id="btn-favoritar-text">Salvar</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="quiz-workspace" id="quiz-workspace">
+          <!-- Cartão Principal da Questão -->
+          <div class="card quiz-card">
+            <div class="quiz-meta-bar">
+              <div class="quiz-meta-left">
+                <strong class="quiz-progress-text" id="quiz-progresso">Questão 1 de 30</strong>
+                <span class="meta-dot" aria-hidden="true">•</span>
+                <span class="meta-chip" id="quiz-categoria">Módulo</span>
+                <span class="meta-chip meta-chip-muted" id="quiz-dificuldade">Fácil</span>
+              </div>
+              <span class="meta-chip meta-chip-muted hidden" id="quiz-session-score"></span>
+            </div>
+
+            <div class="progress-track progress-track-sm" aria-hidden="true">
+              <div class="progress-fill" id="quiz-progress-bar" style="width: 0%"></div>
+            </div>
+
+            <div id="quiz-imagem-box" class="sign-frame hidden">
+              <img id="quiz-imagem" src="" alt="Sinalização de trânsito referente à questão" />
+              <span class="sign-code hidden" id="quiz-codigo-placa"></span>
+            </div>
+
+            <h2 id="quiz-enunciado" class="question-prompt"></h2>
+
+            <div id="quiz-alternativas" class="options-list" role="radiogroup" aria-label="Alternativas"></div>
+
+            <div id="quiz-feedback" class="feedback-box hidden" aria-live="polite"></div>
+
+            <div class="quiz-footer">
+              <span class="shortcuts-hint">
+                Atalhos: <kbd>A</kbd>–<kbd>D</kbd> responder · <kbd>Enter</kbd> avançar
+              </span>
+              <div class="btn-row">
+                <button type="button" id="btn-anterior" class="btn btn-outline hidden">Anterior</button>
+                <button type="button" id="btn-proxima" class="btn btn-primary hidden">Próxima</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cartão de Respostas Lateral (Simulado Completo) -->
+          <aside id="quiz-sidebar" class="card answer-sheet hidden" aria-label="Cartão de respostas">
+            <div class="answer-sheet-header">
+              <h3>Cartão de Respostas</h3>
+              <span class="muted small" id="sheet-counter">0/30 respondidas</span>
+            </div>
+            <div id="quiz-mapa" class="question-map"></div>
+            <div class="sheet-legend">
+              <span><i class="legend-dot dot-current"></i> Atual</span>
+              <span><i class="legend-dot dot-answered"></i> Respondida</span>
+              <span><i class="legend-dot dot-flagged"></i> Revisão</span>
+            </div>
+            <button type="button" class="btn btn-primary btn-full" id="btn-entregar-prova">
+              Entregar Prova
+            </button>
+          </aside>
+        </div>
+      </section>
+
+      <!-- TELA DE FLASHCARDS -->
+      <section id="screen-flashcard" class="hidden" aria-label="Sessão de flashcards">
+        <div class="session-toolbar">
+          <div class="session-left">
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-voltar-fc">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
+              <span>Voltar ao início</span>
+            </button>
+            <span class="session-mode-label">Flashcards</span>
+          </div>
+          <div class="session-right">
+            <span class="meta-chip" id="fc-progresso">Restam 0</span>
+            <button type="button" class="btn btn-outline btn-sm" id="btn-fc-favoritar" title="Salvar questão nos favoritos">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <span id="btn-fc-favoritar-text">Salvar</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="flashcard-wrap">
+          <div class="card flashcard" id="flashcard-box" tabindex="0" role="button" aria-label="Virar flashcard">
+            <div class="flashcard-meta">
+              <span class="meta-chip" id="fc-categoria">Módulo</span>
+              <span class="meta-chip meta-chip-muted" id="fc-dificuldade">Fácil</span>
+            </div>
+
+            <div id="fc-frente" class="flashcard-face">
+              <span class="eyebrow">Pergunta</span>
+              <div id="fc-imagem-box" class="sign-frame hidden">
+                <img id="fc-imagem" src="" alt="Sinalização de trânsito" />
+                <span class="sign-code hidden" id="fc-codigo-placa"></span>
+              </div>
+              <h2 id="fc-enunciado" class="question-prompt"></h2>
+              <p class="fc-hint" id="fc-flip-hint">Clique no cartão ou pressione <kbd>Espaço</kbd> para revelar a resposta</p>
+            </div>
+
+            <div id="fc-verso" class="flashcard-answer hidden">
+              <div class="divider-subtle"></div>
+              <span class="eyebrow text-success">Resposta Correta</span>
+              <p id="fc-resposta" class="fc-answer-text"></p>
+              <p id="fc-comentario" class="fc-commentary"></p>
+            </div>
+          </div>
+
+          <div id="fc-controles" class="fc-controls hidden">
+            <button type="button" class="btn btn-outline btn-fc-review" id="btn-fc-revisar">
+              <kbd>1</kbd> Revisar depois
+            </button>
+            <button type="button" class="btn btn-success btn-fc-master" id="btn-fc-dominado">
+              <kbd>2</kbd> Já sei (Dominado)
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- TELA DE RESULTADO -->
+      <section id="screen-result" class="hidden" aria-label="Resultado da avaliação">
+        <div class="card result-summary-card">
+          <div class="result-banner" id="result-banner">
+            <div class="result-status-icon" id="result-icon" aria-hidden="true"></div>
+            <div>
+              <span class="eyebrow" id="result-subtitle">Boletim de Desempenho</span>
+              <h1 id="result-titulo">Resultado</h1>
+              <p id="result-resumo" class="muted"></p>
+            </div>
+          </div>
+
+          <div class="result-metrics">
+            <div class="result-metric">
+              <span class="kpi-label">Acertos</span>
+              <strong class="kpi-value" id="res-acertos">0/0</strong>
+            </div>
+            <div class="result-metric">
+              <span class="kpi-label">Aproveitamento</span>
+              <strong class="kpi-value" id="res-pct">0%</strong>
+            </div>
+            <div class="result-metric">
+              <span class="kpi-label">Nota Mínima</span>
+              <strong class="kpi-value" id="res-corte">20 (66,7%)</strong>
+            </div>
+            <div class="result-metric" id="res-tempo-box">
+              <span class="kpi-label">Tempo Utilizado</span>
+              <strong class="kpi-value" id="res-tempo">--</strong>
+            </div>
+          </div>
+
+          <div class="result-categories" id="result-categories"></div>
+
+          <div class="result-actions">
+            <button type="button" class="btn btn-primary" id="btn-res-menu">Voltar ao Início</button>
+            <button type="button" class="btn btn-outline hidden" id="btn-refazer-erradas">Refazer Erradas Desta Sessão</button>
+            <button type="button" class="btn btn-outline" id="btn-res-novo">Novo Simulado</button>
+          </div>
+        </div>
+
+        <div class="card result-review-card">
+          <div class="review-header">
+            <h2>Gabarito Comentado</h2>
+            <div class="segmented" role="tablist" aria-label="Filtrar revisão">
+              <button type="button" class="seg-btn active" data-filter="erradas" id="tab-rev-erradas">Erradas (0)</button>
+              <button type="button" class="seg-btn" data-filter="todas" id="tab-rev-todas">Todas (0)</button>
+              <button type="button" class="seg-btn" data-filter="acertadas" id="tab-rev-acertadas">Acertadas (0)</button>
+            </div>
+          </div>
+          <div id="result-revisao" class="review-list"></div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>Ferramenta independente de estudos para a prova teórica de habilitação (CTB). Sem vínculo com órgãos públicos de trânsito.</p>
+  </footer>
+
+  <!-- MODAL DE CONFIRMAÇÃO / AVISO -->
+  <div id="app-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <h3 id="modal-title">Confirmação</h3>
+      <p id="modal-message" class="muted"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" id="modal-cancel">Cancelar</button>
+        <button type="button" class="btn btn-primary" id="modal-confirm">Confirmar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

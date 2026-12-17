@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="SAU-21 Aeroporto">
+  <rect x="14" y="14" width="172" height="172" rx="16" fill="#007A33" />
+  <rect x="21" y="21" width="158" height="158" rx="11" fill="none" stroke="#FFFFFF" stroke-width="3.5" />
+<path d="M100 50 L108 82 L148 106 V118 L108 104 L106 130 L122 142 V150 L100 144 L78 150 V142 L94 130 L92 104 L52 118 V106 L92 82 Z" fill="#FFFFFF" />
+</svg>

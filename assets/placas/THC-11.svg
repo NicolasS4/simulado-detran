@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="THC-11 Biblioteca">
+  <rect x="14" y="14" width="172" height="172" rx="16" fill="#6D4423" />
+  <rect x="21" y="21" width="158" height="158" rx="11" fill="none" stroke="#FFFFFF" stroke-width="3.5" />
+<g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round">  <path d="M100 66 Q80 58 58 64 V110 Q80 104 100 112 Q120 104 142 110 V64 Q120 58 100 66 Z" />  <line x1="100" y1="66" x2="100" y2="112" /></g><rect x="64" y="134" width="52" height="8" fill="#FFFFFF" /><polygon points="138,138 114,124 114,152" fill="#FFFFFF" />
+</svg>

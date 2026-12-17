@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="R-31 Pedestre, ande pela direita">
+  <circle cx="100" cy="100" r="88" fill="#C8102E" />
+  <circle cx="100" cy="100" r="70" fill="#FFFFFF" />
+<g transform="translate(-10 -10) scale(0.75)" style="transform-origin:100px 100px">
+  <g fill="#111827">
+    <circle cx="102" cy="58" r="9" />
+    <path d="M94 72 Q102 68 110 74 L118 92 L126 98 L121 105 L109 97 L106 89 L102 103 L115 138 L105 142 L95 113 L84 142 L74 138 L88 99 L89 83 L79 94 L73 88 Z" />
+  </g>
+</g><rect x="64" y="128" width="54" height="10" fill="#111827" /><polygon points="138,133 114,119 114,147" fill="#111827" />
+
+</svg>

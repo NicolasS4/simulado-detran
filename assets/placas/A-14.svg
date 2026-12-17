@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="A-14 Semáforo à frente">
+  <g transform="translate(100 100) rotate(45)">
+    <rect x="-66" y="-66" width="132" height="132" rx="12" fill="#FACC15" />
+    <rect x="-60" y="-60" width="120" height="120" rx="8" fill="none" stroke="#111827" stroke-width="5" />
+  </g>
+<rect x="81" y="54" width="38" height="92" rx="8" fill="#111827" /><circle cx="100" cy="72" r="10" fill="#EF4444" /><circle cx="100" cy="100" r="10" fill="#FACC15" /><circle cx="100" cy="128" r="10" fill="#22C55E" />
+</svg>

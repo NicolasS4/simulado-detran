@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="TNA-06 Patrimônio natural">
+  <rect x="14" y="14" width="172" height="172" rx="16" fill="#6D4423" />
+  <rect x="21" y="21" width="158" height="158" rx="11" fill="none" stroke="#FFFFFF" stroke-width="3.5" />
+<g fill="#FFFFFF">  <circle cx="128" cy="70" r="11" />  <polygon points="52,126 86,74 118,126" />  <polygon points="94,126 120,86 148,126" />  <path d="M52 138 Q76 130 100 138 Q124 146 148 138 V146 H52 Z" /></g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="R-15 Altura máxima permitida 4,5m">
+  <circle cx="100" cy="100" r="88" fill="#C8102E" />
+  <circle cx="100" cy="100" r="70" fill="#FFFFFF" />
+<polygon points="100,48 90,34 110,34" fill="#111827" /><polygon points="100,152 90,166 110,166" fill="#111827" /><text x="100" y="114" text-anchor="middle" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="800">4,5m</text>
+
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="SAU-10 Pronto-socorro">
+  <rect x="14" y="14" width="172" height="172" rx="16" fill="#0055A4" />
+  <rect x="21" y="21" width="158" height="158" rx="11" fill="none" stroke="#FFFFFF" stroke-width="3.5" />
+  <rect x="34" y="34" width="132" height="132" rx="8" fill="#FFFFFF" />
+<rect x="88" y="56" width="24" height="88" rx="3" fill="#C8102E" /><rect x="56" y="88" width="88" height="24" rx="3" fill="#C8102E" />
+</svg>

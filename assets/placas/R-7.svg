@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="R-7 Proibido ultrapassar">
+  <circle cx="100" cy="100" r="88" fill="#C8102E" />
+  <circle cx="100" cy="100" r="70" fill="#FFFFFF" />
+<g transform="translate(-26 2) scale(0.76)" style="transform-origin:100px 100px">
+  <g fill="#111827">
+    <path d="M72 88 L80 68 Q83 63 90 63 H110 Q117 63 120 68 L128 88 Z" />
+    <path d="M64 87 H136 Q142 87 142 94 V116 H58 V94 Q58 87 64 87 Z" />
+    <rect x="64" y="116" width="15" height="14" rx="3" />
+    <rect x="121" y="116" width="15" height="14" rx="3" />
+    <path d="M77 86 L83 71 H117 L123 86 Z" fill="#FFFFFF" />
+    <circle cx="72" cy="101" r="6" fill="#FFFFFF" />
+    <circle cx="128" cy="101" r="6" fill="#FFFFFF" />
+    <rect x="86" y="98" width="28" height="8" rx="2" fill="#FFFFFF" />
+  </g>
+</g><g transform="translate(26 2) scale(0.76)" style="transform-origin:100px 100px">
+  <g fill="#111827">
+    <path d="M72 88 L80 68 Q83 63 90 63 H110 Q117 63 120 68 L128 88 Z" />
+    <path d="M64 87 H136 Q142 87 142 94 V116 H58 V94 Q58 87 64 87 Z" />
+    <rect x="64" y="116" width="15" height="14" rx="3" />
+    <rect x="121" y="116" width="15" height="14" rx="3" />
+    <path d="M77 86 L83 71 H117 L123 86 Z" fill="#FFFFFF" />
+    <circle cx="72" cy="101" r="6" fill="#FFFFFF" />
+    <circle cx="128" cy="101" r="6" fill="#FFFFFF" />
+    <rect x="86" y="98" width="28" height="8" rx="2" fill="#FFFFFF" />
+  </g>
+</g>
+  <line x1="48" y1="48" x2="152" y2="152" stroke="#C8102E" stroke-width="15" stroke-linecap="butt" />
+
+</svg>

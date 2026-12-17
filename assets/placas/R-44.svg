@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="R-44 Circulação compartilhada de ciclistas e pedestres">
+  <circle cx="100" cy="100" r="88" fill="#C8102E" />
+  <circle cx="100" cy="100" r="70" fill="#FFFFFF" />
+<g transform="translate(-26 -4) scale(0.68)" style="transform-origin:100px 100px">
+  <g fill="#111827">
+    <circle cx="102" cy="58" r="9" />
+    <path d="M94 72 Q102 68 110 74 L118 92 L126 98 L121 105 L109 97 L106 89 L102 103 L115 138 L105 142 L95 113 L84 142 L74 138 L88 99 L89 83 L79 94 L73 88 Z" />
+  </g>
+</g><g transform="translate(26 8) scale(0.58)" style="transform-origin:100px 100px">
+  <g fill="none" stroke="#111827" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="68" cy="116" r="18" />
+    <circle cx="132" cy="116" r="18" />
+    <path d="M68 116 L94 86 H120 L132 116" />
+    <path d="M94 86 L104 116 H68" />
+    <path d="M115 76 H126 L120 86" />
+    <path d="M88 78 H100" />
+  </g>
+</g>
+
+</svg>

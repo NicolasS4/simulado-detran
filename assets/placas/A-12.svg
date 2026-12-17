@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="A-12 Interseção em círculo">
+  <g transform="translate(100 100) rotate(45)">
+    <rect x="-66" y="-66" width="132" height="132" rx="12" fill="#FACC15" />
+    <rect x="-60" y="-60" width="120" height="120" rx="8" fill="none" stroke="#111827" stroke-width="5" />
+  </g>
+<g fill="none" stroke="#111827" stroke-width="10" stroke-linecap="round">  <path d="M100 66 A34 34 0 0 0 68 112" />  <path d="M74 122 A34 34 0 0 0 126 122" />  <path d="M132 112 A34 34 0 0 0 108 67" /></g><polygon points="64,122 60,104 77,112" fill="#111827" /><polygon points="134,116 117,126 128,136" fill="#111827" /><polygon points="100,66 114,56 114,75" fill="#111827" />
+</svg>

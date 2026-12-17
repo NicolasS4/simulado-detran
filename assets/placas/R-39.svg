@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="R-39 Circulação exclusiva de caminhão">
+  <circle cx="100" cy="100" r="88" fill="#C8102E" />
+  <circle cx="100" cy="100" r="70" fill="#FFFFFF" />
+
+  <g fill="#111827">
+    <rect x="48" y="72" width="66" height="44" rx="3" />
+    <path d="M118 82 H138 L150 98 V116 H118 Z" />
+    <path d="M123 86 H135 L143 97 H123 Z" fill="#FFFFFF" />
+    <circle cx="70" cy="120" r="10" />
+    <circle cx="70" cy="120" r="4" fill="#FFFFFF" />
+    <circle cx="134" cy="120" r="10" />
+    <circle cx="134" cy="120" r="4" fill="#FFFFFF" />
+  </g>
+
+
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="TNA-05 Cachoeira">
+  <rect x="14" y="14" width="172" height="172" rx="16" fill="#6D4423" />
+  <rect x="21" y="21" width="158" height="158" rx="11" fill="none" stroke="#FFFFFF" stroke-width="3.5" />
+<g fill="#FFFFFF">  <rect x="50" y="64" width="44" height="58" rx="4" />  <path d="M90 66 C118 66 124 88 124 128 H108 C108 96 102 82 90 82 Z" />  <path d="M90 86 C104 86 106 102 106 128 H96 C96 108 94 98 90 98 Z" />  <path d="M52 136 Q70 128 88 136 Q106 144 124 136 Q136 130 148 136 V146 H52 Z" /></g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="SAU-06 Serviço telefônico">
+  <rect x="14" y="14" width="172" height="172" rx="16" fill="#0055A4" />
+  <rect x="21" y="21" width="158" height="158" rx="11" fill="none" stroke="#FFFFFF" stroke-width="3.5" />
+<path d="M68 58 L84 52 L96 76 L82 86 C88 102 98 112 114 118 L124 104 L148 116 L142 132 C120 144 56 80 68 58 Z" fill="#FFFFFF" />
+</svg>
